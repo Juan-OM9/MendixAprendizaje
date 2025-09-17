@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página sobre Mendix</title>
+    <!--se incluye hoja de estilo css-->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <h1 style="display: inline-block; margin-left: 10px;">Mendix</h1>
+    <img src="img/mendix_logo.jpg" alt="no puede"> 
+    <!--menu-->
+    <nav>
+        <!--Se utiliza el simbolo de # para hacer vinculos a un id en el mismo doc-->
+        <a href="#" onclick="mostrarSeccion('mendix')">Que es mendix?</a>
+        <a href="#" onclick="mostrarSeccion('ventajas')">ventajas</a>
+        <a href="#" onclick="mostrarSeccion('casos')">Casos</a>
+        <a href="#" onclick="mostrarSeccion('recursos')">Recursos</a>
+        <a href="#" onclick="mostrarSeccion('Datos')">Datos del desarrollador</a>
+    </nav>
+ 
+     <!--separador con linea horizontal-->
+    <section id="mendix" class="active">
+        <h2>Que es Mendix?</h2>
+        <p>
+        Mendix es una plataforma de desarrollo low-code (código bajo) habilitada para IA que permite a empresas crear, desplegar y mantener aplicaciones empresariales web y móviles de forma más rápida y eficiente utilizando herramientas visuales y componentes preconstruidos, en lugar de escribir código tradicional
+        </p>
+    
+        <hr>
+     <h2>Low-code</h2>
+        <p>El low-code es un enfoque de desarrollo de software que permite crear aplicaciones de manera más rápida y sencilla utilizando interfaces gráficas, componentes preconstruidos y configuraciones visuales, en lugar de escribir todo el código manualmente.
+        </p>
+        <hr>
+        <img src="img/mendix_logo.jpg" alt="no puede">
+        <hr>
+        <!--Video acerca de mendix-->
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/t2kDAD4Srjs" 
+            title="YouTube video player" 
+         frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section id="ventajas">
+    <h2>Ventajas de trabajar con Mendix</h2>
+        <p>
+        Mendix es una de las plataformas low-code más populares para crear aplicaciones empresariales. Sus ventajas principales se enfocan en la rapidez, colaboración y escalabilidad. Aquí te dejo las más destacadas:
+        </p>
+        <ul>
+        <li>desarrollo rapido</li>
+        <li>colaboracion entre perfiles tecnicos</li>
+        <li>multiexperiencia</li>
+        <li>integracion sencilla</li>
+        <li>automatizacion</li>
+        </ul>
+        <hr>
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/ExZkPSyKtX4" 
+            title="YouTube video player" 
+         frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+
+    </section>
+
+    <section id="casos">
+        <h2>Casos de uso de Mendix</h2>
+        <p>
+      Mendix se usa mucho en entornos empresariales porque permite digitalizar procesos rápidamente y crear aplicaciones sin tener que invertir demasiado en desarrollo tradicional.
+        </p>
+     <ol>
+        <li>PostNL</li>
+        <li>Liberty Mutual</li>
+        <li>Rabo bank</li>
+        <li>Erie insurance</li>
+     </ol>
+        <hr>
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/LtCv7vPilhw" 
+            title="YouTube video player" 
+         frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section id="recursos">
+     <h2 >Recursos de aprendizaje</h2>
+     <p>
+        Mendix cuenta con una amplia gama de interes por lo cual hay muchas fuentes y recursos de aprendizaje para mendix, como lo pueden ser certificaciones, paginas web, videos, blogs etc..
+     </p>
+     <p>Visita el sitio </p>
+     <a href="http://academy.mendix.com" target="_blank" rel="noopener noreferrer">Mendix</a>
+
+
+
+     <h3>Otros recursos de aprendizaje</h3>
+     <ul>
+        <li><a href="http://docs.mendix.com" target="_blank" rel="noopener noreferrer">Mendix docs</a></li>
+        <li><a href="http://forum.mendix.com" target="_blank" rel="noopener noreferrer">Mendix comunidad</a></li>
+        <li><a href="http://www.youtube.com/@MendixTech" target="_blank" rel="noopener noreferrer">Canal oficial de mendix</a></li>
+        </ul>
+        <hr>
+        <h1>Video para aprender desde cero</h1>
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/oaSAJnOdejA" 
+            title="YouTube video player" 
+         frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section id="Datos">
+        <h2>Desarrollado por</h2>
+        <p>Juan Gilberto Mejia Ortiz
+            <hr>
+            <h2>Contacto:</h2> 4181299146
+            
+        </p>
+    </section>
+
+    <Script>
+        function mostrarSeccion(id) {
+            document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+
+            document.getElementById(id).classList.add("active");
+        }
+    </Script>
+</body>
+</html>
